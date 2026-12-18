@@ -1,2 +1,5 @@
 xl710_unlock
 .vscode
+xl710_unlock_static
+tests/test_unlock
+xl710-backup-*.txt
